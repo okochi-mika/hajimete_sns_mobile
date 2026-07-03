@@ -1,0 +1,114 @@
+.navbar-brand {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #ff6699;
+    font-family: 'Noto Sans JP', sans-serif !important;
+}
+
+.link-custom {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ff6699;
+}
+
+.nav-link {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ff6699;
+}
+
+.card-text {
+    line-height: 1.8 !important;
+}
+
+.profile-title {
+  color: #FF69B4;
+  font-family: 'Noto Sans JP', sans-serif !important;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.btn {
+  border-radius: 25px;
+  box-shadow: 0 4px 6px rgba(255, 105, 180, 0.3);
+  transition: all 0.2s ease;
+}
+
+.btn {
+  border-radius: 25px;
+  box-shadow: 0 4px 6px rgba(255, 105, 180, 0.3);
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 8px rgba(255, 105, 180, 0.4);
+}
+
+/* 下部タブバー（スマホ幅のみ表示） */
+.bottom-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1030;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #fff;
+    border-top: 1px solid #f0d6e2;
+    box-shadow: 0 -2px 8px rgba(255, 105, 180, 0.15);
+    padding-bottom: env(safe-area-inset-bottom, 0);
+}
+
+.bottom-nav-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 8px 0 6px;
+    font-size: 0.65rem;
+    color: #b5879c;
+    text-decoration: none;
+}
+
+.bottom-nav-item i {
+    font-size: 1.35rem;
+    line-height: 1;
+}
+
+.bottom-nav-item.active {
+    color: #ff6699;
+}
+
+/* スマホ幅では下部タブバーの高さぶん、本文に余白を確保 */
+@media (max-width: 767.98px) {
+    .pb-mobile-nav {
+        padding-bottom: 64px;
+    }
+}
+
+/* 投稿一覧・詳細のコンテンツ幅（固定%指定の代わり） */
+.content-wrap {
+    width: 100%;
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 12px;
+    padding-right: 12px;
+    box-sizing: border-box;
+}
+
+/* 投稿内の画像・動画・音声をスマホ幅でも枠内に収める */
+.post-media {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
+
+
